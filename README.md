@@ -112,26 +112,3 @@ Suggestions, improvements, and contributions are welcome!
 
 
  
-## 🌐 Connect With Me
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-ArjunSharma--55-181717?style=for-the-badge&logo=github)](https://github.com/ArjunSharma-55)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Arjun_Sharma-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/arjun-sharma-4dd4955/)
-
-[![X](https://img.shields.io/badge/X-ArjunSharma055-000000?style=for-the-badge&logo=x)](https://x.com/ArjunSharma055)
-
-[![Instagram](https://img.shields.io/badge/Instagram-arjunxsh-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/arjunxsh)
-
-</div>
-
----
-
-<div align="center">
-
-**💛 Thanks for visiting COLORX!**
-
-*Explore Colors. Create Without Limits.* 🎨
-
-</div>
